@@ -1,0 +1,30 @@
+---
+layout: page
+title: Publications &amp; Presentations
+permalink: /publications/
+---
+<h2>Publications</h2>
+<ul class="pub-list">
+  {% for p in site.data.publications.publications %}
+  <li>
+    <span class="year">{{ p.year }}</span>
+    <div>
+      <p class="pub-title">{% if p.link %}<a href="{{ p.link }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</p>
+      <p class="pub-meta">{{ p.role }} · {{ p.venue }}</p>
+    </div>
+  </li>
+  {% endfor %}
+</ul>
+
+<h2>Presentations</h2>
+<ul class="pub-list">
+  {% for p in site.data.publications.presentations %}
+  <li>
+    <span class="year">{{ p.year }}</span>
+    <div>
+      <p class="pub-title">{% if p.link %}<a href="{{ p.link }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</p>
+      <p class="pub-meta">{{ p.venue }}</p>
+    </div>
+  </li>
+  {% endfor %}
+</ul>

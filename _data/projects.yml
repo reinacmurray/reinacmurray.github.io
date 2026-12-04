@@ -1,0 +1,70 @@
+# Add, remove or reorder projects here. "link" is optional.
+- title: Who Owns America®
+  org: Lincoln Institute of Land Policy
+  years: 2023 – 2026
+  tags: [Land ownership, National dataset, Program leadership]
+  summary: >-
+    Scaled a Baltimore pilot into a national parcel-ownership dataset supporting 15+ client projects.
+    Secured funding, set priorities, and grew the program team from 1 to 3 analysts. The program is
+    highlighted in the Esri Press book Parcels: How Property Shapes Geography.
+
+- title: Corporate Ownership of Residential Land
+  org: Who Owns America® · Lincoln Institute of Land Policy
+  years: 2025
+  tags: [Housing, Research, Media]
+  summary: >-
+    Led research for a report mapping corporate ownership of residential parcels, covered by The Atlantic,
+    USA Today, Stateline, and Next City. Served as the data expert in national media interviews. The findings
+    spurred a new research RFP funding outside teams to study land financialization with the dataset.
+
+- title: Housing-Suitable Public Lands
+  org: Who Owns America® · Lincoln Institute of Land Policy
+  years: 2024
+  tags: [Federal policy, Housing, Spatial analysis]
+  summary: >-
+    Analyzed public land suitable for housing and briefed Biden administration officials on the findings.
+    The work was cited in the White House's July 2024 fact sheet and became the basis for a 2025
+    Boston Globe op-ed by the Lincoln Institute's President.
+
+- title: Data Centers & Communities
+  org: Center for Geospatial Solutions
+  years: 2026
+  tags: [Digital infrastructure, Cartography, Policy]
+  summary: >-
+    Leading research on how data centers are represented spatially. Guided the analysis and designed the maps
+    for Developing a Data Center Policy, a guide for communities navigating AI and digital infrastructure.
+
+- title: JHU Global COVID-19 Dashboard
+  org: Johns Hopkins University
+  years: 2020 – 2023
+  tags: [GIS administration, Public health, Licensing]
+  summary: >-
+    Led GIS administration for the Global and US COVID-19 dashboards. The global dashboard drew more than
+    3.17 billion views and was, at the time, Esri's most-used service ever. Turned the lessons into library
+    guidelines for high-visibility public projects.
+
+- title: Abuelas Project
+  org: Latinos in Heritage Conservation
+  years: 2021 – 2024
+  tags: [Strategic planning, Cultural heritage, Capacity building]
+  summary: >-
+    Led a year-long planning process with the board and drafted the technical plan behind a proposal that won
+    $750,000 from the Mellon Foundation. Built the first web application and trained fellows, one of whom won
+    Esri's 2024 StoryMaps Competition.
+
+- title: Massachusetts "Yes in God's Back Yard"
+  org: Client engagement for the Lynch Foundation
+  years: 2023 – 2026
+  tags: [Housing, Web application, Advocacy]
+  summary: >-
+    Delivered a statewide analysis and web application that helped the Lynch Foundation advocate for
+    Massachusetts' faith-based housing bill.
+
+- title: Rosenwald Schools Inventory
+  org: National Trust for Historic Preservation
+  years: 2017 – 2018
+  tags: [Historic preservation, Data aggregation, Grants]
+  summary: >-
+    Won a National Park Service grant to start a comprehensive inventory of Rosenwald Schools from 14+ state and
+    federal sources. The inventory supported advocacy that led to the Rosenwald Schools National Historical Park
+    Act being introduced in Congress in 2026.

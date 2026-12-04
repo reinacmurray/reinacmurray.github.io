@@ -1,0 +1,25 @@
+title: Reina Chano Murray
+tagline: Data, geospatial systems & strategy
+description: Reina Chano Murray builds data teams, geospatial systems, and the strategy that connects them.
+author: Reina Chano Murray
+email: 
+linkedin: reinacmurray
+# For a user site (username.github.io) leave baseurl empty.
+# For a project site (username.github.io/repo-name) set baseurl: "/repo-name"
+baseurl: ""
+url: ""
+markdown: kramdown
+permalink: /blog/:year/:month/:title/
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+nav:
+  - title: Home
+    url: /
+  - title: Projects
+    url: /projects/
+  - title: Publications & Talks
+    url: /publications/
+  - title: Resume
+    url: /resume/
+exclude: [README.md, Gemfile, Gemfile.lock]

@@ -1,0 +1,52 @@
+# Add new items to the top of each list. "link" is optional.
+publications:
+  - title: "Parcels: How Property Shapes Geography"
+    role: Contributor (program highlight)
+    venue: Esri Press
+    year: Forthcoming Feb 2027
+  - title: "Developing a Data Center Policy: A Guide for Communities Navigating AI and Digital Infrastructure"
+    role: Contributor (research and maps)
+    venue: Lincoln Institute of Land Policy
+    year: 2026
+  - title: "Who Owns America: Mapping Corporate Ownership of Residential Land"
+    role: Lead Researcher
+    venue: Lincoln Institute of Land Policy
+    year: 2025
+  - title: "The Johns Hopkins University Center for Systems Science and Engineering COVID-19 Dashboard: Data Collection Process, Challenges Faced, and Lessons Learned"
+    role: Contributor
+    venue: "The Lancet Infectious Diseases, vol. 22, issue 12, pp. e370–e376"
+    year: 2022
+    link: https://doi.org/10.1016/S1473-3099(22)00434-0
+  - title: "A Role for the Library in Public Research: The Global COVID-19 Dashboard"
+    role: Co-author
+    venue: "portal: Libraries and the Academy, vol. 22, no. 1, pp. 7–25"
+    year: 2022
+    link: https://dx.doi.org/10.1353/pla.2022.0007
+  - title: "Preservation Technology: Opening the Field to New Possibilities"
+    role: Co-editor and co-author of introduction
+    venue: "Forum Journal (National Trust for Historic Preservation), vol. 32, no. 1, pp. 3–4"
+    year: Fall 2018
+    link: https://muse.jhu.edu/article/701676
+
+presentations:
+  - title: "The Role of Nonprofits in Housing Policy"
+    venue: Esri User Conference
+    year: July 2026
+  - title: "What We Understand About Land Ownership"
+    venue: Lincoln Institute of Land Policy Journalists Forum
+    year: December 2025
+  - title: "Affordable Housing: Where to Build & How to Pay for It"
+    venue: Lincoln Institute of Land Policy webinar
+    year: December 2024
+  - title: "Supporting the Software: Best Practices for Administering ArcGIS"
+    venue: "Esri Education Summit · Guest presenter, Technical Workshop session"
+    year: July 2022
+  - title: "Praise the Group: Replicating Production Environments with ArcGIS Online Groups"
+    venue: "Esri Education Summit · User presentation, Dotting the i: IT Issues in GIS Education"
+    year: July 2022
+  - title: "Public Research and the JHU Global COVID-19 Dashboard"
+    venue: Geo4Lib Camp · Keynote
+    year: February 2021
+  - title: "The Story and Evolution of the JHU Global COVID-19 Dashboard"
+    venue: Esri Education Summit · Plenary
+    year: July 2020

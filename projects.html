@@ -1,0 +1,19 @@
+---
+layout: page
+title: Select Projects
+permalink: /projects/
+---
+<p class="intro">A selection of work across land and housing data, public health, digital infrastructure, and cultural heritage.</p>
+<div class="project-list">
+  {% for p in site.data.projects %}
+  <article class="project">
+    <div class="project-head">
+      <h2>{% if p.link %}<a href="{{ p.link }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h2>
+      <span class="dates">{{ p.years }}</span>
+    </div>
+    <p class="org">{{ p.org }}</p>
+    <p>{{ p.summary }}</p>
+    {% if p.tags %}<ul class="tags">{% for t in p.tags %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
+  </article>
+  {% endfor %}
+</div>
