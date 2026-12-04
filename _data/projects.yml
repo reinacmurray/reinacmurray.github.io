@@ -1,43 +1,22 @@
 # Add, remove or reorder projects here. "link" is optional.
-- title: Who Owns America®
-  org: Lincoln Institute of Land Policy
-  years: 2023 – 2026
-  tags: [Land ownership, National dataset, Program leadership]
-  summary: >-
-    Scaled a Baltimore pilot into a national parcel-ownership dataset supporting 15+ client projects.
-    Secured funding, set priorities, and grew the program team from 1 to 3 analysts. The program is
-    highlighted in the Esri Press book Parcels: How Property Shapes Geography.
-
-- title: Corporate Ownership of Residential Land
-  org: Who Owns America® · Lincoln Institute of Land Policy
-  years: 2025
-  tags: [Housing, Research, Media]
-  summary: >-
-    Led research for a report mapping corporate ownership of residential parcels, covered by The Atlantic,
-    USA Today, Stateline, and Next City. Served as the data expert in national media interviews. The findings
-    spurred a new research RFP funding outside teams to study land financialization with the dataset.
-
-- title: Housing-Suitable Public Lands
-  org: Who Owns America® · Lincoln Institute of Land Policy
-  years: 2024
-  tags: [Federal policy, Housing, Spatial analysis]
-  summary: >-
-    Analyzed public land suitable for housing and briefed Biden administration officials on the findings.
-    The work was cited in the White House's July 2024 fact sheet and became the basis for a 2025
-    Boston Globe op-ed by the Lincoln Institute's President.
-
 - title: Data Centers & Communities
   org: Center for Geospatial Solutions
   years: 2026
   tags: [Digital infrastructure, Cartography, Policy]
   summary: >-
-    Leading research on how data centers are represented spatially. Guided the analysis and designed the maps
-    for Developing a Data Center Policy, a guide for communities navigating AI and digital infrastructure.
+    I'm working with the Lincoln Institute's Land & Water team on their data center research initiative. I'm overseeing research by my team on how data centers are represented spatially, evaluating data center datasets, and designed the maps for the Land & Water's recent publication, Developing a Data Center Policy: a guide for communities navigating AI and digital infrastructure.
+
+- title: Who Owns America®
+  org: Lincoln Institute of Land Policy
+  years: 2023 – 2026
+  tags: [Land ownership, Parcel data, Program leadership]
+  summary: >-
+    I grew a promising pilot into a portfolio of projects focused on land ownership. Who Owns America (WHOA) started with a simple arcpy script and a question: ‘Who owns the land in America?’ Project-by-project, I negotiated data partnerships, collaborated with leadership on the initiative's strategy, and built a brilliant team that transformed that initial script and question into a proprietary methodology and dataset that classifies land ownership for each parcel across the country. Our first public report became one of the Lincoln Institute’s most successful publications to date, with coverage in The Atlantic and other outlets, and our analysis of public land for housing was cited by the Biden Administration in its July 2024 plan to address the affordable housing crisis.
 
 - title: JHU Global COVID-19 Dashboard
   org: Johns Hopkins University
   years: 2020 – 2023
-  tags: [GIS administration, Public health, Licensing]
+  tags: [GIS administration, Public health]
   summary: >-
     Led GIS administration for the Global and US COVID-19 dashboards. The global dashboard drew more than
     3.17 billion views and was, at the time, Esri's most-used service ever. Turned the lessons into library
@@ -51,14 +30,6 @@
     Led a year-long planning process with the board and drafted the technical plan behind a proposal that won
     $750,000 from the Mellon Foundation. Built the first web application and trained fellows, one of whom won
     Esri's 2024 StoryMaps Competition.
-
-- title: Massachusetts "Yes in God's Back Yard"
-  org: Client engagement for the Lynch Foundation
-  years: 2023 – 2026
-  tags: [Housing, Web application, Advocacy]
-  summary: >-
-    Delivered a statewide analysis and web application that helped the Lynch Foundation advocate for
-    Massachusetts' faith-based housing bill.
 
 - title: Rosenwald Schools Inventory
   org: National Trust for Historic Preservation
