@@ -1,17 +1,20 @@
 # Add new items to the top of each list. "link" is optional.
 publications:
   - title: "Parcels: How Property Shapes Geography"
-    role: Contributor (program highlight)
+    role: Contributor
     venue: Esri Press
     year: Forthcoming Feb 2027
+    link: https://regrid.com/book
   - title: "Developing a Data Center Policy: A Guide for Communities Navigating AI and Digital Infrastructure"
     role: Contributor (research and maps)
     venue: Lincoln Institute of Land Policy
     year: 2026
+    link: https://www.lincolninst.edu/publications/findings-reports/developing-data-center-policy/
   - title: "Who Owns America: Mapping Corporate Ownership of Residential Land"
     role: Lead Researcher
     venue: Lincoln Institute of Land Policy
     year: 2025
+    link: https://www.lincolninst.edu/publications/other/who-owns-america-mapping-corporate-ownership-residential-land/
   - title: "The Johns Hopkins University Center for Systems Science and Engineering COVID-19 Dashboard: Data Collection Process, Challenges Faced, and Lessons Learned"
     role: Contributor
     venue: "The Lancet Infectious Diseases, vol. 22, issue 12, pp. e370–e376"
@@ -50,3 +53,4 @@ presentations:
   - title: "The Story and Evolution of the JHU Global COVID-19 Dashboard"
     venue: Esri Education Summit · Plenary
     year: July 2020
+    link: https://www.youtube.com/watch?v=8EA9pF9KD1I&themeRefresh=1
