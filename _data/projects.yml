@@ -2,40 +2,34 @@
 - title: Data Centers & Communities
   org: Center for Geospatial Solutions
   years: 2026
-  tags: [Digital infrastructure, Cartography, Policy]
+  tags: [Data, Policy]
   summary: >-
-    I'm working with the Lincoln Institute's Land & Water team on their data center research initiative. I'm overseeing research by my team on how data centers are represented spatially, evaluating data center datasets, and designed the maps for the Land & Water's recent publication, Developing a Data Center Policy: a guide for communities navigating AI and digital infrastructure.
+    I'm working with the Lincoln Institute's Land & Water team on their data center research initiative. I'm overseeing research by my team on how data centers are represented spatially, evaluating data center datasets, and designed the maps for the Land & Water's recent publication, [Developing a Data Center Policy: A Guide for Communities Navigating AI and Digital Infrastructure](https://www.lincolninst.edu/publications/findings-reports/developing-data-center-policy/).
 
 - title: Who Owns America®
   org: Lincoln Institute of Land Policy
   years: 2023 – 2026
-  tags: [Land ownership, Parcel data, Program leadership]
+  tags: [Data, Program Development]
   summary: >-
-    I grew a promising pilot into a portfolio of projects focused on land ownership. Who Owns America (WHOA) started with a simple arcpy script and a question: ‘Who owns the land in America?’ Project-by-project, I negotiated data partnerships, collaborated with leadership on the initiative's strategy, and built a brilliant team that transformed that initial script and question into a proprietary methodology and dataset that classifies land ownership for each parcel across the country. Our first public report became one of the Lincoln Institute’s most successful publications to date, with coverage in The Atlantic and other outlets, and our analysis of public land for housing was cited by the Biden Administration in its July 2024 plan to address the affordable housing crisis.
+    I grew a promising pilot into a portfolio of projects focused on land ownership. Who Owns America (WHOA) started with a simple arcpy script and a question: ‘Who owns the land in America?’ Project-by-project, I negotiated data partnerships, collaborated with leadership on the initiative's strategy, and built a brilliant team that transformed that initial script and question into a proprietary methodology and dataset that classifies land ownership for each parcel across the country. Our [first public report](https://www.lincolninst.edu/publications/other/who-owns-america-mapping-corporate-ownership-residential-land/) became one of the Lincoln Institute’s most successful publications to date, with coverage in [The Atlantic](https://www.theatlantic.com/ideas/2025/12/private-equity-housing-changes/685138/) and other outlets, and our analysis of public land for housing was cited by the Biden Administration in its [July 2024 plan](https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2024/07/16/fact-sheet-president-biden-announces-major-new-actions-to-lower-housing-costs-by-limiting-rent-increases-and-building-more-homes/) to address the affordable housing crisis.
 
 - title: JHU Global COVID-19 Dashboard
   org: Johns Hopkins University
   years: 2020 – 2023
-  tags: [GIS administration, Public health]
-  summary: >-
-    Led GIS administration for the Global and US COVID-19 dashboards. The global dashboard drew more than
-    3.17 billion views and was, at the time, Esri's most-used service ever. Turned the lessons into library
-    guidelines for high-visibility public projects.
+  tags: [Data, GIS administration, Public health]
+  summary: >- 
+    I led GIS administration for the Global and US COVID-19 dashboards. The global dashboard drew more than 3.17 billion views, becoming a global reference for the public throughout the pandemic. As lead GIS administrator, I maintained the university’s geospatial infrastructure: platforms, software, license agreements, data, and the scripts that held it together. Eventually, I turned the lessons learned into library guidelines for high-visibility public projects.
 
 - title: Abuelas Project
   org: Latinos in Heritage Conservation
   years: 2021 – 2024
-  tags: [Strategic planning, Cultural heritage, Capacity building]
+  tags: [Strategic planning, Capacity building]
   summary: >-
-    Led a year-long planning process with the board and drafted the technical plan behind a proposal that won
-    $750,000 from the Mellon Foundation. Built the first web application and trained fellows, one of whom won
-    Esri's 2024 StoryMaps Competition.
+    I laid the groundwork for LHC to develop its own GIS capacity and staff. In 2021, I led a year-long strategic planning process with LHC’s board to design the Abuelas Project, a multi-year digital initiative celebrating Latinx cultural heritage. I drafted the technical implementation plan, which was approved by the board in July 2022 and included in a proposal that won $750,000 from the Mellon Foundation. The following year, I implemented the approved plan alongside LHC’s inaugural executive director, set up LHC in Esri’s nonprofit program, built the initial web application, and trained fellows and staff in how to use ArcGIS Online and StoryMaps. A fellow’s StoryMap subsequently won [Esri’s 2024 StoryMaps Competition (Digital Humanities category)](https://www.esri.com/arcgis-blog/products/arcgis-storymaps/announcements/congratulations-to-the-2024-arcgis-storymaps-competition-winners). 
 
-- title: Rosenwald Schools Inventory
+- title: GIS Task Force
   org: National Trust for Historic Preservation
   years: 2017 – 2018
-  tags: [Historic preservation, Data aggregation, Grants]
+  tags: [Strategic planning, Capacity building]
   summary: >-
-    Won a National Park Service grant to start a comprehensive inventory of Rosenwald Schools from 14+ state and
-    federal sources. The inventory supported advocacy that led to the Rosenwald Schools National Historical Park
-    Act being introduced in Congress in 2026.
+    As the National Trust’s first in-house GIS hire, I defined what a preservation-focused GIS practice at a national organization could look like. The "systems" in Geographic Information Systems refers to the hardware, software, data, methods, and most importantly, the people, that make up a GIS. I got to build out that entire system, and earning buy-in from the people was the critical piece. I met colleagues where they were, showing them what GIS could do for their work across advocacy, research, fundraising and more, and ultimately turning skeptics into collaborators. This culminated in leading the National Trust's GIS Task Force, where I ultimately developed a five-year strategic plan to grow the organization's expertise in GIS and related technologies. 

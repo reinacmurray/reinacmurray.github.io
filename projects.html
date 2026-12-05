@@ -12,7 +12,7 @@ permalink: /projects/
       <span class="dates">{{ p.years }}</span>
     </div>
     <p class="org">{{ p.org }}</p>
-    <p>{{ p.summary }}</p>
+    {{ p.summary | markdownify }}
     {% if p.tags %}<ul class="tags">{% for t in p.tags %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
   </article>
   {% endfor %}
